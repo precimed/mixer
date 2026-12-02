@@ -198,7 +198,8 @@ These tutorials depend on pre-downloaded reference data, as described [here](#re
 show-casing unique trait architecture vs partial and full polygenic overlap scenarios.
 
 * See [usecases/mixer_real.md](usecases/mixer_real.md) for tutorial on cross-trait MiXeR analysis
-More information is in [the legacy README file](CROSS_TRAIT_README.md) describing cross-trait analysis.
+More information is in [the legacy tutorial](usecases/cross_trait_legacy_tutorial.md)
+describing cross-trait analysis.
 
 * See jupyter notebook [usecases/run_mixer.ipynb](usecases/run_mixer.ipynb) for submitting a bunch of MiXeR jobs at once, with lists of primary and secondary traits.
 
